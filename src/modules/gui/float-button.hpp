@@ -6,7 +6,7 @@
 #define ECLIPSE_USE_FLOATING_BUTTON
 #endif
 
-namespace eclipse::gui {
+namespace cyber::gui {
 
     class FloatingButton : public cocos2d::CCMenu {
     protected:

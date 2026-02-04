@@ -3,7 +3,7 @@
 #include <ranges>
 #include <modules/config/config.hpp>
 
-namespace eclipse::hack {
+namespace cyber::hack {
     static bool s_lateInit = false;
 
     bool isLateInit() {

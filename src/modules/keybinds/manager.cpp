@@ -19,7 +19,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     Keys& operator++(Keys& key) {
         key = static_cast<Keys>(static_cast<int>(key) + 1);
         return key;

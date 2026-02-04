@@ -6,7 +6,7 @@
 #include <Geode/modify/EffectGameObject.hpp>
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(MuteLevelAudioOnDeath) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");

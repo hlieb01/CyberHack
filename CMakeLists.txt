@@ -12,7 +12,7 @@ else()
 endif()
 set(CMAKE_CXX_VISIBILITY_PRESET hidden)
 
-project(EclipseMenu VERSION 1.0.0 LANGUAGES CXX)
+project(CyberHack VERSION 1.0.0 LANGUAGES CXX)
 
 set(MACOS_SOURCES "")
 if (APPLE)

@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GJBaseGameLayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     void onHideParticles(bool state) {
         auto change_particles_state = [](PlayerObject* player, bool toggle) {
             player->m_playerGroundParticles->setVisible(toggle);

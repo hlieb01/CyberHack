@@ -5,7 +5,7 @@
 
 #include <Geode/binding/FMODAudioEngine.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     void setPitch(float pitch) {
         static FMOD::DSP* pitchShifter = nullptr;
 

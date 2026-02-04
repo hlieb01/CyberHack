@@ -15,7 +15,7 @@
 #include <Windows.h>
 #endif
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(LockCursor) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.global");

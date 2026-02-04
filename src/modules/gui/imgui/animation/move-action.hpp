@@ -4,7 +4,7 @@
 #include <imgui.h>
 #include <memory>
 
-namespace eclipse::gui::animation {
+namespace cyber::gui::animation {
     /// @brief Class which controls the animation process
     class MoveAction {
     public:

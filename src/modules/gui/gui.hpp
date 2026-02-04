@@ -7,11 +7,11 @@
 #include "popup.hpp"
 #include "components/base-component.hpp"
 
-namespace eclipse::labels {
+namespace cyber::labels {
     struct LabelSettings;
 }
 
-namespace eclipse::gui {
+namespace cyber::gui {
 
     class MenuTab;
     class ButtonComponent;

@@ -3,7 +3,7 @@
 #include <modules/gui/imgui/imgui.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     Window::Window(std::string title, Function<void()>&& onDraw) {
         m_title = std::move(title);

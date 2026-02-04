@@ -5,7 +5,7 @@
 
 #include <Geode/modify/EditorUI.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
 
     class $hack(HideUI) {
         void init() override {

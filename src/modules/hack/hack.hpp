@@ -6,7 +6,7 @@
 constexpr int32_t SAFE_HOOK_PRIORITY = 0x500000;
 constexpr int32_t FIRST_HOOK_PRIORITY = -0x500000;
 
-namespace eclipse::hack {
+namespace cyber::hack {
     void safeHooksAll(std::map<std::string, std::shared_ptr<geode::Hook>>& hooks);
     void safeHooks(
         std::map<std::string, std::shared_ptr<geode::Hook>>& hooks,
@@ -39,22 +39,22 @@ namespace eclipse::hack {
 #define FIRST_PRIORITY(name) SAFE_SET_PRIO(name, FIRST_HOOK_PRIORITY)
 
 // Sets specified hooks priority to SAFE_HOOK_PRIORITY
-#define SAFE_HOOKS(class, ...) eclipse::hack::safeHooks(self.m_hooks, #class, { __VA_ARGS__ })
+#define SAFE_HOOKS(class, ...) cyber::hack::safeHooks(self.m_hooks, #class, { __VA_ARGS__ })
 
 // Sets all hooks priority to SAFE_HOOK_PRIORITY
-#define SAFE_HOOKS_ALL() eclipse::hack::safeHooksAll(self.m_hooks)
+#define SAFE_HOOKS_ALL() cyber::hack::safeHooksAll(self.m_hooks)
 
 // Sets specified hooks priority to FIRST_HOOK_PRIORITY
-#define FIRST_HOOKS(class, ...) eclipse::hack::firstHooks(self.m_hooks, #class, { __VA_ARGS__ })
+#define FIRST_HOOKS(class, ...) cyber::hack::firstHooks(self.m_hooks, #class, { __VA_ARGS__ })
 
 // Sets all hooks priority to FIRST_HOOK_PRIORITY
-#define FIRST_HOOKS_ALL() eclipse::hack::firstHooksAll(self.m_hooks)
+#define FIRST_HOOKS_ALL() cyber::hack::firstHooksAll(self.m_hooks)
 
 // Adds a delegate toggle for specified methods in the modify class
-#define HOOKS_TOGGLE(id, class, ...) eclipse::hack::setupToggles(id, self.m_hooks, #class, { __VA_ARGS__ })
+#define HOOKS_TOGGLE(id, class, ...) cyber::hack::setupToggles(id, self.m_hooks, #class, { __VA_ARGS__ })
 
 // Adds a delegate toggle for all hooks in the modify class
-#define HOOKS_TOGGLE_ALL(id) eclipse::hack::setupTogglesAll(id, self.m_hooks)
+#define HOOKS_TOGGLE_ALL(id) cyber::hack::setupTogglesAll(id, self.m_hooks)
 
 // Creates an onModify method with hooks set to SAFE_PRIORITY
 #define ENABLE_SAFE_HOOKS(class, ...)\
@@ -106,7 +106,7 @@ static void onModify(auto& self) {\
     #define ECLIPSE_DLL __attribute__((visibility("default")))
 #endif
 
-namespace eclipse::hack {
+namespace cyber::hack {
     /// @brief Base class for all hacks.
     class Hack {
     public:
@@ -156,19 +156,19 @@ namespace eclipse::hack {
     void lateInitializeHacks();
 
     #define REGISTER_HACK(hackClass) $execute {\
-        auto& hacks = eclipse::hack::getHacks();\
+        auto& hacks = cyber::hack::getHacks();\
         auto hack = std::make_shared<hackClass>();\
         hacks.push_back(hack);\
-        if (eclipse::hack::isLateInit()) {\
+        if (cyber::hack::isLateInit()) {\
             hack->init();\
         }\
-        if constexpr (!std::is_same_v<decltype(&hackClass::update), decltype(&eclipse::hack::Hack::update)>) {\
-            eclipse::hack::getUpdatedHacks().push_back(hack);\
+        if constexpr (!std::is_same_v<decltype(&hackClass::update), decltype(&cyber::hack::Hack::update)>) {\
+            cyber::hack::getUpdatedHacks().push_back(hack);\
         }\
-        if constexpr (!std::is_same_v<decltype(&hackClass::isCheating), decltype(&eclipse::hack::Hack::isCheating)>) {\
-            eclipse::hack::getCheatingHacks().push_back(hack);\
+        if constexpr (!std::is_same_v<decltype(&hackClass::isCheating), decltype(&cyber::hack::Hack::isCheating)>) {\
+            cyber::hack::getCheatingHacks().push_back(hack);\
         }\
     }
 
-    #define $hack(name) dummy_##name##_hack; struct ECLIPSE_DLL name : eclipse::hack::Hack
+    #define $hack(name) dummy_##name##_hack; struct ECLIPSE_DLL name : cyber::hack::Hack
 }

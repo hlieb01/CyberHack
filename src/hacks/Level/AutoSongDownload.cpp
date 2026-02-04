@@ -5,7 +5,7 @@
 
 #include <Geode/modify/LevelInfoLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(AutoSongDownload) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

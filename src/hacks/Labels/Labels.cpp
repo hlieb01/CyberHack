@@ -18,7 +18,7 @@
 
 #include "Label.hpp"
 
-namespace eclipse::hacks::Labels {
+namespace cyber::hacks::Labels {
     static std::vector<labels::LabelSettings> s_labels;
 
     time_t getTimestamp() {
@@ -403,7 +403,7 @@ namespace eclipse::hacks::Labels {
                });
             tab->addButton("labels.import")->callback([this] {
                 geode::utils::file::FilePickOptions::Filter filter;
-                filter.description = "Eclipse Label (*.ecl)";
+                filter.description = "CyberHack Label (*.ecl)";
                 filter.files.insert("*.ecl");
 
                 geode::utils::file::pick(

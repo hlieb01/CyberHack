@@ -2,7 +2,7 @@
 #include <functional>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Input float component to input a value from a range.
     class InputFloatComponent : public Component {
     public:

@@ -4,7 +4,7 @@
 #include <modules/gui/components/radio.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class RadioButtonsMenuNode : public cocos2d::CCNode {
     protected:
         std::vector<RadioButtonComponent*> m_radioButtons;

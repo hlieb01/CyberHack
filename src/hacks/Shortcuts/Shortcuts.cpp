@@ -7,7 +7,7 @@
 
 struct ToggleDevToolsEvent : geode::Event { ToggleDevToolsEvent() {} };
 
-namespace eclipse::hacks::Shortcuts {
+namespace cyber::hacks::Shortcuts {
     class $hack(Shortcuts) {
         using FileEvent = geode::Task<geode::Result<std::filesystem::path>>;
 

@@ -19,7 +19,7 @@
 #include <modules.hpp>
 #include <ranges>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     enum class SafeModeState {
         Normal,   // no cheats detected
         Cheating, // cheats detected
@@ -315,7 +315,7 @@ namespace eclipse::hacks::Global {
         if (s_attemptCheats.empty() ) {
             FLAlertLayer::create(
                 nullptr,
-                "Safe Mode (Eclipse)",
+                "Safe Mode (CyberHack)",
                 "<cr>Progress saving is disabled.</c>\n\n"
                 "<cy>Safe Mode is enabled. Progress will NOT be saved for any attempts until you disable Safe Mode.</c>",
                 "OK", nullptr, 400, true, 0, 1
@@ -323,7 +323,7 @@ namespace eclipse::hacks::Global {
         } else {
             FLAlertLayer::create(
                 nullptr,
-                "Safe Mode (Eclipse)",
+                "Safe Mode (CyberHack)",
                 fmt::format(
                     "<cr>Progress saving is disabled.</c>\n\n"
                     "<cy>Safe Mode is enabled. Progress will NOT be saved for any attempts until you disable Safe Mode.</c>"
@@ -365,7 +365,7 @@ namespace eclipse::hacks::Global {
 
         FLAlertLayer::create(
             nullptr,
-            "Auto-Safe Mode (Eclipse)",
+            "Auto-Safe Mode (CyberHack)",
             fmt::format(
                 "<cr>Progress saving is disabled for this level.</c>\n\n"
                 "<cy>Auto-Safe Mode is active because cheats are enabled.</c>\n"

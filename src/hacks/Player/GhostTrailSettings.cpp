@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $modify(PlayerObjectGTHook, PlayerObject){
         struct Fields {
             GhostType m_curGhostType = GhostType::Disabled;

@@ -3,7 +3,7 @@
 #include <modules/gui/cocos/nodes/FallbackBMFont.hpp>
 #include "translations.hpp"
 
-namespace eclipse::i18n {
+namespace cyber::i18n {
     bool DownloadPopup::setup(std::string const& charset) {
         this->setID("download-popup"_spr);
         m_closeBtn->setVisible(false);
@@ -86,7 +86,7 @@ namespace eclipse::i18n {
         auto path = geode::Mod::get()->getConfigDir() / "bmfonts" / GEODE_MOD_ID / fmt::format("font_{}{}", m_charset, ext);
 
         auto url = fmt::format(
-            "https://raw.githubusercontent.com/EclipseMenu/EclipseMenu/refs/heads/main/resources/BitmapFonts/{}",
+            "https://raw.githubusercontent.com/CyberHackMenu/CyberHackMenu/refs/heads/main/resources/BitmapFonts/{}",
             path.filename()
         );
         this->startDownloadFile(path, url);

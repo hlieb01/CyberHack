@@ -27,7 +27,7 @@
     #include <cstring>
 #endif
 
-namespace eclipse::utils {
+namespace cyber::utils {
     std::mt19937_64& getRng() {
         static std::mt19937_64 rng{std::random_device{}()};
         return rng;
@@ -187,7 +187,7 @@ namespace eclipse::utils {
             ? config::get<"global.tpsbypass", float>(240.f) : 240.f;
     }
 
-    cocos2d::CCMenu* getEclipseUILayer() {
+    cocos2d::CCMenu* getCyberHackUILayer() {
         auto uiLayer = utils::get<UILayer>();
         if (!uiLayer) return nullptr;
 

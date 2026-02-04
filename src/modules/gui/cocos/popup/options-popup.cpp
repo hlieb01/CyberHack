@@ -7,7 +7,7 @@
 
 #include "content-view.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     bool OptionsPopup::setup(MenuTab const& tab) {
         auto const tm = ThemeManager::get();
 

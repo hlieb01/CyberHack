@@ -4,7 +4,7 @@
 #include <vector>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Combo component for selecting entries from a path.
     class FilesystemComboComponent : public Component {
     public:

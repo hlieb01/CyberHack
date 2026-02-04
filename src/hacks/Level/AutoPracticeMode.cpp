@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(AutoPracticeMode) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

@@ -4,7 +4,7 @@
 #include <modules/labels/variables.hpp>
 #include "LabelContainer.hpp"
 
-namespace eclipse::hacks::Labels {
+namespace cyber::hacks::Labels {
 
     bool SmartLabel::init(std::string_view text, std::string const& font) {
         if (!EmojiLabel::init("", font))

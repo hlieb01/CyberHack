@@ -13,7 +13,7 @@
 #include <Geode/modify/PlayLayer.hpp>
 #include <Geode/modify/EditorUI.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     static bool s_isDead = false;
     static GameObject* s_collisionObject = nullptr;
     static std::deque<std::pair<cocos2d::CCRect, cocos2d::CCRect>> s_playerTrail1, s_playerTrail2;

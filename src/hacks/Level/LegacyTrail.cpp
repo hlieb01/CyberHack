@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCMotionStreak.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(LegacyTrail) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");
@@ -59,7 +59,7 @@ namespace eclipse::hacks::Level {
                 m_tBlendFunc.src = GL_SRC_ALPHA;
                 m_tBlendFunc.dst = GL_ONE_MINUS_SRC_ALPHA;
 
-                auto program = eclipse::utils::get<cocos2d::CCShaderCache>()->programForKey(
+                auto program = cyber::utils::get<cocos2d::CCShaderCache>()->programForKey(
                     kCCShader_PositionTextureColor
                 );
                 this->setShaderProgram(program);

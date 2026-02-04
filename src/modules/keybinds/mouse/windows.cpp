@@ -4,7 +4,7 @@
 
 #include <Geode/modify/CCEGLView.hpp>
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     Keys convertMouseKey(int button) {
         switch (button) {
             case GLFW_MOUSE_BUTTON_LEFT: return Keys::MouseLeft;

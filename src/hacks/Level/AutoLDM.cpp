@@ -6,7 +6,7 @@
 #include <Geode/modify/EditLevelLayer.hpp>
 #include <Geode/modify/LevelInfoLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
 
     class $hack(AutoLDM) {
         void init() override {

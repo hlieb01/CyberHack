@@ -3,7 +3,7 @@
 #include <modules/gui/color.hpp>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Input text component to get user input as a string.
     class ColorComponent : public Component {
     public:

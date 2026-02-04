@@ -6,7 +6,7 @@
 #include <Geode/modify/HardStreak.hpp>
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Creator { // i didnt do this properly :P
+namespace cyber::hacks::Creator { // i didnt do this properly :P
 
     /*class $hack(EditorWaveTrail) {
         void init() override {

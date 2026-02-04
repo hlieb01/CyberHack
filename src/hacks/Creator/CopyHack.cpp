@@ -5,7 +5,7 @@
 
 #include <Geode/modify/LevelInfoLayer.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(CopyBypass) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.creator");

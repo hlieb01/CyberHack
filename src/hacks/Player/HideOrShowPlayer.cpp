@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $modify(PlayerObjectTVHook, PlayerObject){
         struct Fields {
             bool m_isPlayerInvis = false;

@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(Shipcopter) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");

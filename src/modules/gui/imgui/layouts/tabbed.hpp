@@ -3,7 +3,7 @@
 #include "../core/window.hpp"
 #include "../animation/move-action.hpp"
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
     class TabbedLayout : public Layout {
     public:
         TabbedLayout() { m_mode = LayoutMode::Tabbed; }

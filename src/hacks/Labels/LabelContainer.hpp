@@ -1,6 +1,6 @@
 #pragma once
 
-namespace eclipse::hacks::Labels {
+namespace cyber::hacks::Labels {
 
     class SmartLabel;
 

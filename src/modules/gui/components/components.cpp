@@ -18,7 +18,7 @@
 #include <modules/gui/gui.hpp>
 #include <modules/labels/setting.hpp>
 
-namespace eclipse::gui {
+namespace cyber::gui {
     template <typename T>
     T get_value(std::string_view key, T defaultValue, bool useTemp) {
         return useTemp

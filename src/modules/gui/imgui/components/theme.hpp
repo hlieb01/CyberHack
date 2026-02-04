@@ -6,7 +6,7 @@
 #include <functional.hpp>
 #include <Geode/platform/platform.hpp>
 
-namespace eclipse::gui {
+namespace cyber::gui {
     class Component;
     class LabelComponent;
     class ToggleComponent;
@@ -25,7 +25,7 @@ namespace eclipse::gui {
     class LabelSettingsComponent;
 }
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
     constexpr float DEFAULT_SCALE = 1.0f GEODE_ANDROID(* 1.42f);
     constexpr float INV_DEFAULT_SCALE = 1.0f / DEFAULT_SCALE;
 

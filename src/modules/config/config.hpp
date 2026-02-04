@@ -9,7 +9,7 @@
 #include <nlohmann/detail/value_t.hpp>
 #endif
 
-namespace eclipse::config {
+namespace cyber::config {
     /// @brief Get the container for the configuration file.
     nlohmann::json& getStorage();
 

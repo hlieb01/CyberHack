@@ -1,7 +1,7 @@
 #pragma once
 #include <functional.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class CCMenuItemSpriteExtraPro : public CCMenuItemSpriteExtra {
     public:
         static CCMenuItemSpriteExtraPro* create(

@@ -5,7 +5,7 @@
 
 #include <Geode/modify/LevelEditorLayer.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
     class $hack(SmoothTrail) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.creator");

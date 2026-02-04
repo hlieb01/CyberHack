@@ -9,7 +9,7 @@
 constexpr float MIN_FPS = 1.f;
 constexpr float MAX_FPS = 100000.f;
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(FPSBypass) {
     public:
         static void updateRefreshRate() {

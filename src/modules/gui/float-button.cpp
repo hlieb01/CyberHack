@@ -6,7 +6,7 @@
 #include <Geode/modify/CCScene.hpp>
 using namespace cocos2d;
 
-namespace eclipse::gui {
+namespace cyber::gui {
     FloatingButton* FloatingButton::get() {
         static FloatingButton* instance = create();
         return instance;

@@ -6,7 +6,7 @@
 #include <modules/gui/color.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::imgui::themes {
+namespace cyber::gui::imgui::themes {
     bool MegaOverlay::checkbox(
         std::string const& label, bool& value, bool isSearchedFor, FunctionRef<void()> postDraw
     ) const {

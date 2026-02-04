@@ -6,20 +6,24 @@
 		"android": "2.2074",
 		"ios": "2.2074"
 	},
-	"version": "v1.7.0",
-	"id": "eclipse.eclipse-menu",
-	"name": "Eclipse",
+	"version": "v1.0.0",
+	"id": "cyber.cyber-hack",
+	"name": "Cyber Hack",
 	"links": {
-		"homepage": "https://eclipse.menu",
-		"source": "https://github.com/EclipseMenu/EclipseMenu",
+		"homepage": "https://github.com/hlieb01/CyberHack",
+		"source": "https://github.com/hlieb01/CyberHack",
 		"community": "https://discord.gg/NnpwFRDMND"
 	},
 	"api": { "include": [ "include/*.hpp" ] },
 	"tags": ["cheat", "gameplay", "utility", "customization", "interface"],
-	"developers": ["Eclipse Team", "ninXout", "Prevter", "maxnu", "Firee", "SpaghettDev"],
-	"description": "A next-generation mod menu for Geometry Dash.",
+	"developers": ["Cyber Team", "Eclipse Team"],
+	"description": "A next-generation mod menu for Geometry Dash, forked from Eclipse.",
 	"early-load": true,
 	"incompatibilities": [{
+		"id": "eclipse.eclipse-menu",
+		"version": "*",
+		"importance": "superseded"
+	}, {
 		"id": "prevter.openhack",
 		"version": "*",
 		"importance": "superseded"
@@ -74,12 +78,12 @@
 		"menu-keybind": {
 			"type": "custom:keybind",
 			"name": "Menu Keybind",
-			"description": "The keybind to open the Eclipse menu.",
+			"description": "The keybind to open the Cyber Hack menu.",
 			"platforms": ["win", "mac"]
 		},
 		"menu-style": {
 			"name": "Menu Style",
-			"description": "Choose the style of the Eclipse menu.",
+			"description": "Choose the style of the Cyber Hack menu.",
 			"type": "string",
 			"one-of": ["ImGui", "Cocos"],
 			"default": {

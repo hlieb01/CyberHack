@@ -1,6 +1,6 @@
 #include "CCMenuItemExt.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     CCMenuItemSpriteExtraPro* CCMenuItemSpriteExtraPro::create(
         CCNode* sprite,
         Function<void(CCMenuItemSpriteExtraPro*)>&& callback

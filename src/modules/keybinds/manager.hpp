@@ -10,7 +10,7 @@
 #include <utility>
 #include <vector>
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     enum class Keys {
         None,
 

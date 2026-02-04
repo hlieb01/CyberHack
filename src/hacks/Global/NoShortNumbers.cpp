@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GameToolbox.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(NoShortNumbers) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.global");

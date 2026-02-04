@@ -1,10 +1,10 @@
 #pragma once
 
-namespace eclipse::gui {
+namespace cyber::gui {
     class MenuTab;
 }
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ContentView;
 
     /// @brief A popup with a ContentView for displaying extra hack options.

@@ -19,7 +19,7 @@
 #include <modules/gui/cocos/nodes/FallbackBMFont.hpp>
 #include "scroll-layer.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     ContentView* ContentView::create(cocos2d::CCSize const& size, MenuTab const& tab) {
         auto ret = new ContentView();
         if (ret->init(size, tab)) {

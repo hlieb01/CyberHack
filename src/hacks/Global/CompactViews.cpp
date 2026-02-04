@@ -6,7 +6,7 @@
 #include <Geode/modify/CustomListView.hpp>
 #include <Geode/modify/LevelCell.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(CompactEditorLevels) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.global");

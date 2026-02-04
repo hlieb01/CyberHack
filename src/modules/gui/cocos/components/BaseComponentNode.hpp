@@ -4,7 +4,7 @@
 #include <modules/gui/theming/manager.hpp>
 #include <modules/i18n/translations.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
 
     /// @brief Base class for all component nodes.
     /// @tparam S The subclass type.
@@ -28,7 +28,7 @@ namespace eclipse::gui::cocos {
         }
 
         void openDescriptionPopup(cocos2d::CCObject*) {
-            eclipse::Popup::create(
+            cyber::Popup::create(
                 i18n::get_(m_component->getTitle()),
                 i18n::get_(m_component->getDescription())
             );

@@ -1,7 +1,7 @@
 #pragma once
 #include <functional.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class TranslatedLabel;
 
     class OneOfPicker : public cocos2d::CCMenu {

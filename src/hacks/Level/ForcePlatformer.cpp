@@ -6,7 +6,7 @@
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(ForcePlatformer) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

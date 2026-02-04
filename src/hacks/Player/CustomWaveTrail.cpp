@@ -11,7 +11,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
 
     static cocos2d::CCDrawNode* s_currentStreak = nullptr;
     static cocos2d::CCDrawNode* s_currentStreak2 = nullptr;

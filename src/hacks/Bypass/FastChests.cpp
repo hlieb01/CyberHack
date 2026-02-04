@@ -5,7 +5,7 @@
 
 #include <Geode/modify/RewardUnlockLayer.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(FastChests) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

@@ -3,7 +3,7 @@
 #include <modules/keybinds/manager.hpp>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Component for picking a keybind.
     class KeybindComponent : public Component {
     public:

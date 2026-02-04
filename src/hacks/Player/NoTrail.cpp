@@ -10,7 +10,7 @@
 #define GEODE_IS_ARM 1
 #endif
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     // CCMotionStreak functions are too small to be hooked on ARM
     #ifdef GEODE_IS_ARM
     class $modify(NoTrailPOHook, PlayerObject) {

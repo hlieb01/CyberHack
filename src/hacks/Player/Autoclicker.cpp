@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GJBaseGameLayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(AutoClicker) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");

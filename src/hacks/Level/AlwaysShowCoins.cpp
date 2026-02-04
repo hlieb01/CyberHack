@@ -9,7 +9,7 @@
 #include <Geode/modify/GameObject.hpp>
 #include <Geode/modify/GJBaseGameLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     void onChangeShowCoins(bool state) {
         static cocos2d::CCObject* uncollectedSecretCoin = nullptr;
         static cocos2d::CCObject* uncollectedUserCoin = nullptr;

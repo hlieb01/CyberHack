@@ -3,6 +3,6 @@
 #include <map>
 #include <string>
 
-namespace eclipse::api {
+namespace cyber::api {
     std::map<std::string, StdFunction<bool()>> const& getCheats();
 }

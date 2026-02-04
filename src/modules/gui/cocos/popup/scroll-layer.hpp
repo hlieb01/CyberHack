@@ -1,6 +1,6 @@
 #pragma once
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     // taken from Object Workshop (a hybrid of robtops cocos and geode)
     class ScrollLayer : public CCScrollLayerExt, public CCScrollLayerExtDelegate {
     protected:

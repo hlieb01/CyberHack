@@ -8,7 +8,7 @@
 #include "../animation/easing.hpp"
 #include "../animation/move-action.hpp"
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     /// @brief A window that can contain components, has its own title and position.
     /// Supports drag and drop, can be minimized, supports animations.

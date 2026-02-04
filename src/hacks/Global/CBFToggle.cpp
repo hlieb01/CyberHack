@@ -4,7 +4,7 @@
 #include <modules/hack/hack.hpp>
 #include <modules/labels/variables.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(CBFToggle) {
         void init() override {}
 

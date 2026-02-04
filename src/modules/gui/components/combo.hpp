@@ -3,7 +3,7 @@
 #include <vector>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Combo component for selecting one of the options.
     class ComboComponent : public Component {
     public:

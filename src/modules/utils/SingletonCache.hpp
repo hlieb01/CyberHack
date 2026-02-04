@@ -1,6 +1,6 @@
 #pragma once
 
-namespace eclipse::utils {
+namespace cyber::utils {
     template <typename T>
     using base_type = std::remove_pointer_t<std::remove_cv_t<T>>;
 

@@ -12,7 +12,7 @@
 #include <modules/labels/setting.hpp>
 #include <modules/gui/imgui/animation/easing.hpp>
 
-namespace eclipse::config {
+namespace cyber::config {
 
     using CallbackMap = std::unordered_map<std::string_view, std::vector<Function<void()>>>;
 

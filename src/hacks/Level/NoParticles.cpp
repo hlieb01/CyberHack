@@ -8,7 +8,7 @@
 #include <Geode/modify/PlayerObject.hpp>
 #endif
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     void onHideParticles(bool state) {
         if (!state) return;
 
@@ -87,7 +87,7 @@ namespace eclipse::hacks::Level {
 
 #ifndef GEODE_IS_WINDOWS
         void playSpeedParticle(float speed) {
-            auto gm = eclipse::utils::get<GameManager>();
+            auto gm = cyber::utils::get<GameManager>();
 
             bool noMiscParticles = config::get<bool>("level.noparticles", false) &&
                 config::get<bool>("level.noparticles.nomiscparticles", false);
@@ -106,7 +106,7 @@ namespace eclipse::hacks::Level {
         ENABLE_SAFE_HOOKS_ALL()
 
         void updateTimeMod(float p0, bool p1) {
-            auto gm = eclipse::utils::get<GameManager>();
+            auto gm = cyber::utils::get<GameManager>();
 
             bool noMiscParticles = config::get<bool>("level.noparticles", false) &&
                 config::get<bool>("level.noparticles.nomiscparticles", false);

@@ -3,7 +3,7 @@
 #include "base-component.hpp"
 #include "../gui.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     class MenuTab;
 
     /// @brief Simple toggle component, that displays a title and a checkbox.

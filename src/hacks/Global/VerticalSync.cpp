@@ -4,7 +4,7 @@
 #include <modules/hack/hack.hpp>
 
 #ifdef GEODE_IS_WINDOWS
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
 
     class $hack(VerticalSync) {
         void init() override {

@@ -7,7 +7,7 @@
 #include <string>
 #include <utility>
 
-namespace eclipse::events {
+namespace cyber::events {
     class RegisterCheatEvent final : public geode::Event {
     public:
         RegisterCheatEvent(std::string name, std::function<bool()> isCheatActive)
@@ -73,7 +73,7 @@ namespace eclipse::events {
     };
 }
 
-namespace eclipse::modules {
+namespace cyber::modules {
     /// @brief Register a cheat with the given name and callback.
     /// @param name The name of the cheat (how it will show up in cheat indicator list).
     /// @param isCheatActive The callback to check if the cheat is active.
@@ -82,7 +82,7 @@ namespace eclipse::modules {
     }
 }
 
-namespace eclipse {
+namespace cyber {
     /// @brief Load a replay from a file path.
     /// @param path The path to the replay file.
     inline geode::Result<> loadReplay(std::filesystem::path const& path) {

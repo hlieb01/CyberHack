@@ -6,7 +6,7 @@
 #include <imgui.h>
 #include <nlohmann/json.hpp>
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     /// @brief A Tab that can contain components, has its own title and position.
     /// Supports drag and drop, can be minimized, supports animations.

@@ -1,7 +1,7 @@
 #pragma once
 #include <modules/gui/gui.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class TranslatedLabel;
 
     /// @brief A container for tab buttons

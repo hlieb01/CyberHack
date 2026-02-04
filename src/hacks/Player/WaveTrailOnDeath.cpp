@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     static bool s_isDead = false;
     class $hack(WaveTrailOnDeath) {
         void init() override {

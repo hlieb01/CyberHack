@@ -8,7 +8,7 @@
 #include <Geode/modify/OBB2D.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     static GameObject* s_rotatedGameObject = nullptr;
     static std::deque<GameObject*> s_affectedGameObjects;
 

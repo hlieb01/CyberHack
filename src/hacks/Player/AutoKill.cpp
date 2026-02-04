@@ -7,7 +7,7 @@
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(AutoKill) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");

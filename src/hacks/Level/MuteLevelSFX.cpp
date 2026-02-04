@@ -5,7 +5,7 @@
 
 #include <Geode/modify/EffectGameObject.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(MuteLevelSFX) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

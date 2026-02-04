@@ -4,7 +4,7 @@
 
 #include "gui.hpp"
 
-namespace eclipse {
+namespace cyber {
     size_t Popup::s_instanceCounter = 0;
 
     void Popup::create(

@@ -5,7 +5,7 @@
 
 class ImFont;
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
     class FontManager {
     public:
         class FontMetadata {

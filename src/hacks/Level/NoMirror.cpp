@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GJBaseGameLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
 
     class $hack(NoMirror) {
         void init() override {

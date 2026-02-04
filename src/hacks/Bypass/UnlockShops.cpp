@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GameManager.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(UnlockShops) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

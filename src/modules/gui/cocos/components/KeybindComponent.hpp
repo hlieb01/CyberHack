@@ -5,7 +5,7 @@
 #include <modules/gui/cocos/nodes/CCMenuItemExt.hpp>
 #include <modules/gui/components/keybind.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class KeybindComponentNode : public BaseComponentNode<KeybindComponentNode, cocos2d::CCMenu, KeybindComponent, float> {
     protected:
         TranslatedLabel* m_keyName{};

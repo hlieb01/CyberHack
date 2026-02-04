@@ -5,7 +5,7 @@
 // all thanks to https://github.com/CallocGD/GD-2.205-Decompiled
 // and also from https://github.com/geode-sdk/geode
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     void ScrollLayer::scrollWheel(float pointX, float pointY) {
         if (pointX != 0.0) {
             CCScrollLayerExt::scrollLayer(pointX);

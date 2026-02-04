@@ -6,7 +6,7 @@
 #include <Geode/Geode.hpp>
 #include <Geode/modify/PlayerObject.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $modify(SolidWaveTrailPOHook, PlayerObject) {
         ALL_DELEGATES_AND_SAFE_PRIO("player.solidwavetrail")
 

@@ -6,7 +6,7 @@
 #include "rendertexture.hpp"
 #include "spinlock.hpp"
 
-namespace eclipse::recorder {
+namespace cyber::recorder {
     class Recorder {
     public:
         void start();

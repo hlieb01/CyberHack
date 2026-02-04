@@ -6,7 +6,7 @@
 #include <Geode/modify/LevelSettingsObject.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $modify(LegacyPhysicsPlayLayer, PlayLayer) {
         struct Fields {
             bool originalFixGravityVal = false;

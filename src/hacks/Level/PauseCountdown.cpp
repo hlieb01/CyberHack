@@ -8,7 +8,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(PauseCount) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

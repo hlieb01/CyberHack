@@ -5,7 +5,7 @@
 #include <modules/gui/cocos/nodes/FallbackBMFont.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     TabMenu* TabMenu::create(Tabs const& tabs, Function<void(int)>&& callback) {
         auto ret = new TabMenu();
         if (ret->init(tabs, std::move(callback))) {

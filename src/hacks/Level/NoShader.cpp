@@ -5,7 +5,7 @@
 
 #include <Geode/modify/ShaderLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(NoShader) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

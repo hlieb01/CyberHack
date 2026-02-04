@@ -4,9 +4,9 @@
 
 #include "FallbackBMFont.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
 
-    ModalPopup* ModalPopup::create(eclipse::Popup&& settings) {
+    ModalPopup* ModalPopup::create(cyber::Popup&& settings) {
         auto ret = new ModalPopup();
         if (ret->initAnchored(260.f, 160.f, std::move(settings), "GJ_square04.png")) {
             ret->autorelease();
@@ -16,7 +16,7 @@ namespace eclipse::gui::cocos {
         return nullptr;
     }
 
-    bool ModalPopup::setup(eclipse::Popup&& settings) {
+    bool ModalPopup::setup(cyber::Popup&& settings) {
         m_closeBtn->setVisible(false);
 
         m_settings = std::move(settings);

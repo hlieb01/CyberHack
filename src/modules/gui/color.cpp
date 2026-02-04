@@ -3,7 +3,7 @@
 #include <fmt/format.h>
 #include <nlohmann/json.hpp>
 
-namespace eclipse::gui {
+namespace cyber::gui {
     Color::operator ImU32() const {
         return ImGui::ColorConvertFloat4ToU32(ImVec4(r, g, b, a));
     }

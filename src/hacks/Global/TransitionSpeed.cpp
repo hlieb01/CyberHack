@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCTransitionFade.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(TransitionSpeed) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.global");

@@ -1,10 +1,10 @@
 #pragma once
 
-namespace eclipse::gui {
+namespace cyber::gui {
     class MenuTab;
 }
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ScrollLayer;
 
     /// @brief A container that displays the current tab components.

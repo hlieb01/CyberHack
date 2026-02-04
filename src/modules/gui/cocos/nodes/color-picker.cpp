@@ -1,6 +1,6 @@
 #include "color-picker.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     bool ColorPicker::init(gui::Color const& original, bool useAlpha, Function<void(gui::Color const&)>&& callback) {
         m_useAlpha = useAlpha;
         m_callback = std::move(callback);

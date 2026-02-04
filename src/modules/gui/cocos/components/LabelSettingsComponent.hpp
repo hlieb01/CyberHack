@@ -7,7 +7,7 @@
 #include <modules/gui/components/label-settings.hpp>
 #include <modules/labels/setting.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class LabelSettingsComponentNode : public BaseComponentNode<LabelSettingsComponentNode, cocos2d::CCMenu, LabelSettingsComponent, float> {
     protected:
         CCMenuItemToggler* m_toggler = nullptr;

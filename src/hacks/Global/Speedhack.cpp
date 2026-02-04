@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCScheduler.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(Speedhack) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.global");

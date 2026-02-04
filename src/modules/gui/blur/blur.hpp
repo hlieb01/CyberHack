@@ -2,7 +2,7 @@
 
 #include <modules/gui/gui.hpp>
 
-namespace eclipse::gui::blur {
+namespace cyber::gui::blur {
     struct Shader {
         GLuint vertex = 0;
         GLuint fragment = 0;

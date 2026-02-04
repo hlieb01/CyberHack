@@ -1,7 +1,7 @@
 #include "FallbackBMFont.hpp"
 #include <modules/i18n/translations.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     template <size_t N>
     struct EmojiToHexConverter {
         static constexpr size_t length = N - 1;
@@ -90,7 +90,7 @@ namespace eclipse::gui::cocos {
         U"🔹"_emoji, // Orbs
 
         // Custom emojis
-        U"🌗"_emoji, // Eclipse Logo
+        U"🌗"_emoji, // CyberHack Logo
         U"🪩"_emoji, // Geode Logo
     };
 

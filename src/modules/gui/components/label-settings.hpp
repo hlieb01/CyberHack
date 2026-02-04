@@ -2,11 +2,11 @@
 #include <functional>
 #include "base-component.hpp"
 
-namespace eclipse::labels {
+namespace cyber::labels {
     struct LabelSettings;
 }
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Component that allows to change label settings.
     class LabelSettingsComponent : public Component {
     public:

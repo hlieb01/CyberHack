@@ -2,7 +2,7 @@
 #include <functional>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Radio button component for selecting one of the options.
     class RadioButtonComponent : public Component {
     public:

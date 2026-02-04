@@ -10,7 +10,7 @@
 #include <Geode/modify/LevelTools.hpp>
 #include <Geode/modify/PauseLayer.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
     class $hack(LevelEdit) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.creator");

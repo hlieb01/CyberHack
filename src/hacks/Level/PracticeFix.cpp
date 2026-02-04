@@ -8,7 +8,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::Hacks::Level {
+namespace cyber::Hacks::Level {
     class $hack(PracticeFix) {
         static bool shouldEnable() {
             bool isRightMode = config::get<int>("bot.practice-fix-mode", 0) == 0;

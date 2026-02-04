@@ -3,7 +3,7 @@
 #include <std23/move_only_function.h>
 #include <functional.hpp>
 
-namespace eclipse {
+namespace cyber {
     /// @brief Represents a classic modal window, with a title, a message and a set of buttons.
     class Popup {
     public:

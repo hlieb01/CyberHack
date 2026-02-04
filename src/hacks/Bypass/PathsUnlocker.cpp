@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GameStatsManager.hpp>
 
-namespace eclipse::hacks::Cosmetic {
+namespace cyber::hacks::Cosmetic {
     class $hack(UnlockPaths) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

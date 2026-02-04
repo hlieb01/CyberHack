@@ -8,7 +8,7 @@
 #include <Geode/loader/Event.hpp>
 #include <matjson.hpp>
 
-namespace eclipse::label {
+namespace cyber::label {
 
     using null_t = std::monostate;
 
@@ -21,7 +21,7 @@ namespace eclipse::label {
 
 }
 
-namespace eclipse::events {
+namespace cyber::events {
 
     class FormatRiftStringEvent final : public geode::Event {
     public:
@@ -60,7 +60,7 @@ namespace eclipse::events {
     };
 }
 
-namespace eclipse::label {
+namespace cyber::label {
     /// @brief Formats a string using the RIFT syntax and variables provided by Eclipse.
     /// @param fmt The format string to use. (see RIFT documentation)
     /// @return The formatted string.

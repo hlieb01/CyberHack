@@ -5,7 +5,7 @@
 #include <vector>
 #include <modules/gui/color.hpp>
 
-namespace eclipse::labels {
+namespace cyber::labels {
     inline static std::array eventNames = {
         "Always", "Custom", "On Death", "On Button Hold", "On Noclip Death"
     };

@@ -3,7 +3,7 @@
 #include <modules/gui/color.hpp>
 #include <modules/gui/cocos/cocos.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ColorPicker : public CCMenuItemSpriteExtra, geode::ColorPickPopupDelegate {
     public:
         static ColorPicker* create(gui::Color const& original, bool useAlpha, Function<void(gui::Color const&)>&& callback) {

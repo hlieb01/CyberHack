@@ -5,7 +5,7 @@
 
 #include <Geode/modify/EditLevelLayer.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(VerifyHack) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.creator");

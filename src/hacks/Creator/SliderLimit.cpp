@@ -6,7 +6,7 @@
 #include <Geode/modify/GJScaleControl.hpp>
 #include <Geode/modify/SliderTouchLogic.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
     // TODO: bypass certain sliders in editor
     class $hack(SliderLimit) {
         void init() override {

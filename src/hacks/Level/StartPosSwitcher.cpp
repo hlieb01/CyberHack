@@ -12,7 +12,7 @@
 #include <Geode/utils/cocos.hpp>
 #include <modules/labels/variables.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     static std::vector<StartPosObject*> startPosObjects;
     static bool levelFinishedLoading = false;
     static int32_t currentStartPosIndex = 0;
@@ -283,7 +283,7 @@ namespace eclipse::hacks::Level {
             auto* switcher = StartposSwitcherNode::create(this);
             if (!switcher) return;
             switcher->setID("startpos-switcher"_spr);
-            if (auto uiMenu = utils::getEclipseUILayer()) {
+            if (auto uiMenu = utils::getCyberHackUILayer()) {
                 uiMenu->addChild(switcher, 1000);
             } else { // fallback
                 m_uiLayer->addChild(switcher, 1000);

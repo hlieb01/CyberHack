@@ -19,7 +19,7 @@ void set##name(type&& value) { member = std::move(value); }
 
 #define COLOR_PROPERTY(member, name) CR_PROPERTY(Color, member, name)
 
-namespace eclipse::gui {
+namespace cyber::gui {
     constexpr auto THEME_SCHEMA_VERSION = 1;
 
     struct ThemeMeta {

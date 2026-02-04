@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCTextInputNode.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(CharLimit) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

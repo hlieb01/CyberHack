@@ -3,7 +3,7 @@
 
 #include <modules/gui/components/input-text.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class InputTextComponentNode : public BaseComponentNode<InputTextComponentNode, cocos2d::CCMenu, InputTextComponent, float>, public TextInputDelegate {
     protected:
         TranslatedLabel* m_label = nullptr;

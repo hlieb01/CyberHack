@@ -3,7 +3,7 @@
 #include <functional>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Button component to execute an action when pressed.
     class ButtonComponent : public Component {
     public:

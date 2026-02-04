@@ -6,7 +6,7 @@
 #include <Geode/modify/MoreSearchLayer.hpp>
 #include <Geode/modify/SongSelectNode.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
     class $hack(DefaultSongBypass) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.creator");

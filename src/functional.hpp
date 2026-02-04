@@ -12,7 +12,7 @@
 #include <std23/function_ref.h>
 #endif
 
-namespace eclipse {
+namespace cyber {
 #ifdef __cpp_lib_move_only_function
     template <typename... Args>
     using Function = std::move_only_function<Args...>;

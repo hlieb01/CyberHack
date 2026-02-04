@@ -13,7 +13,7 @@
 #include <Geode/modify/PlayerObject.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class TrajectorySimulation {
     private:
         PlayerObject* m_player1{};

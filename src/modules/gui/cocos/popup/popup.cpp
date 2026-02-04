@@ -9,7 +9,7 @@
 #include "content-view.hpp"
 #include "tab-menu.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     bool Popup::setup(Tabs const& tabs) {
         auto const tm = ThemeManager::get();
         auto winSize = utils::get<cocos2d::CCDirector>()->getWinSize();

@@ -7,10 +7,10 @@
 #include <Geode/utils/cocos.hpp>
 #include <modules/gui/blur/blur.hpp>
 
-namespace eclipse::gui {
+namespace cyber::gui {
     static auto IMPORT_PICK_OPTIONS = geode::utils::file::FilePickOptions{
         std::nullopt, {{
-            "Eclipse Themes",
+            "CyberHack Themes",
             {"*.zip"}
         }}
     };

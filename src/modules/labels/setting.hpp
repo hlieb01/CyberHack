@@ -6,7 +6,7 @@
 
 enum class BMFontAlignment;
 
-namespace eclipse::labels {
+namespace cyber::labels {
     using LabelsContainer = hacks::Labels::LabelsContainer;
 
     inline static std::array alignmentNames = {

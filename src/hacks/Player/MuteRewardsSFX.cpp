@@ -5,7 +5,7 @@
 
 #include <Geode/modify/FMODAudioEngine.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(MuteRewardsSFX) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");

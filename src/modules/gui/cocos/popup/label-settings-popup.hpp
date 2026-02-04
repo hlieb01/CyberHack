@@ -1,20 +1,20 @@
 #pragma once
 #include <functional.hpp>
 
-namespace eclipse::gui {
+namespace cyber::gui {
     class LabelSettingsComponent;
 }
 
-namespace eclipse::labels {
+namespace cyber::labels {
     struct LabelEvent;
     struct LabelSettings;
 }
 
-namespace eclipse::hacks::Labels {
+namespace cyber::hacks::Labels {
     class SmartLabel;
 }
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class LabelSettingsPopup : public geode::Popup<LabelSettingsComponent*> {
     protected:
         bool setup(LabelSettingsComponent* component) override;

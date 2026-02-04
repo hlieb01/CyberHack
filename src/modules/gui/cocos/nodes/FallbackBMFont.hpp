@@ -1,7 +1,7 @@
 #pragma once
 #include <AdvancedLabel.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
 
     /// @brief Label node that supports translation.
     class TranslatedLabel : public Label {

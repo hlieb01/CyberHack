@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCKeyboardDispatcher.hpp>
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     Keys convertCocosKey(cocos2d::enumKeyCodes key) {
         using namespace cocos2d;
         switch (key) {

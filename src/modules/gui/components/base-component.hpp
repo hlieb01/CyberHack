@@ -2,7 +2,7 @@
 #include <memory>
 #include <string>
 
-namespace eclipse::gui {
+namespace cyber::gui {
     enum class ComponentType {
         Unknown = -1,
         Label, Toggle, RadioButton,

@@ -6,7 +6,7 @@
 #include <Geode/modify/PlayLayer.hpp>
 #include <Geode/modify/CCDelayTime.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(RespawnDelay) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");

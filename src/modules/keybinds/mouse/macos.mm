@@ -20,7 +20,7 @@ using namespace geode::prelude;
 
 using EventType = void(*)(id, SEL, NSEvent*);
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     Keys convertMouseKey(int button) {
         switch(button) {
             case 0:
@@ -102,13 +102,13 @@ method_exchangeImplementations(method##Method, swizzle##Method);
 
 -(void) down:(NSEvent*)event type:(int)type {
 	Loader::get()->queueInMainThread([=]() {
-		eclipse::keybinds::Manager::get()->registerKeyPress(eclipse::keybinds::convertMouseKey(type));
+		cyber::keybinds::Manager::get()->registerKeyPress(cyber::keybinds::convertMouseKey(type));
 	});
 }
 
 -(void) up:(NSEvent*)event type:(int)type {
 	Loader::get()->queueInMainThread([=]() {
-		eclipse::keybinds::Manager::get()->registerKeyRelease(eclipse::keybinds::convertMouseKey(type));
+		cyber::keybinds::Manager::get()->registerKeyRelease(cyber::keybinds::convertMouseKey(type));
 	});
 }
 

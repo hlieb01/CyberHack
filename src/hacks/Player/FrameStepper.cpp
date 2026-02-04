@@ -8,7 +8,7 @@
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/UILayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     // for on-screen UI
     static bool s_frameStepperPressed = false;
     static bool s_frameStepperDown = false;

@@ -10,7 +10,7 @@
 #include <Geode/modify/CCEGLView.hpp>
 #include <Geode/modify/CCTouchDispatcher.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     static std::vector<geode::WeakRef<cocos2d::CCTouch>> touchNodes;
 
     void renderTaps() {

@@ -3,7 +3,7 @@
 #include <string>
 #include <array>
 
-namespace eclipse::gui::animation {
+namespace cyber::gui::animation {
     /// @brief Function pointer for an easing function.
     /// @param t The time.
     /// @return The value at time `t`.

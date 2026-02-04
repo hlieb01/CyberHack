@@ -5,7 +5,7 @@
 #include <unistd.h>
 #endif
 
-namespace eclipse::utils {
+namespace cyber::utils {
     namespace traits
     {
         template <typename T>

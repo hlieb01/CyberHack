@@ -3,7 +3,7 @@
 #include <cmath>
 #include <numbers>
 
-namespace eclipse::gui::animation {
+namespace cyber::gui::animation {
     EasingFunction getEasingFunction(Easing easing, EasingMode mode) {
         auto easingIndex = static_cast<size_t>(easing);
         auto modeIndex = static_cast<size_t>(mode);

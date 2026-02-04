@@ -11,7 +11,7 @@
 
 #include "config.hpp"
 
-namespace eclipse::components {
+namespace cyber::components {
     enum class ComponentType {
         Label, Toggle, Button, InputFloat
     };
@@ -67,7 +67,7 @@ namespace eclipse::components {
     };
 }
 
-namespace eclipse {
+namespace cyber {
     class MenuTab final {
     public:
         static MenuTab find(const std::string& name);
@@ -85,7 +85,7 @@ namespace eclipse {
     };
 }
 
-namespace eclipse::events {
+namespace cyber::events {
     class CreateMenuTabEvent final : public geode::Event {
     public:
         explicit CreateMenuTabEvent(std::string name) : m_name(std::move(name)) {}
@@ -161,7 +161,7 @@ namespace eclipse::events {
 
 #ifndef ECLIPSE_DONT_DEFINE_IMPLS
 
-namespace eclipse {
+namespace cyber {
     /// @brief Get a menu tab handle by name. Creates the tab if it doesn't exist.
     /// @param name The name of the tab.
     inline MenuTab MenuTab::find(const std::string& name) {

@@ -4,7 +4,7 @@
 #include <modules/gui/components/float-toggle.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class FloatToggleComponentNode : public BaseComponentNode<FloatToggleComponentNode, cocos2d::CCMenu, FloatToggleComponent, float>, public TextInputDelegate {
     protected:
         CCMenuItemToggler* m_toggler = nullptr;

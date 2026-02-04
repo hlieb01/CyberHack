@@ -7,7 +7,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::bot {
+namespace cyber::bot {
 
     void Bot::setState(State state) {
         m_state = state;

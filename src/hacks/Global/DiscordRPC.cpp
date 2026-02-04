@@ -15,7 +15,7 @@
 
 #include <Geode/modify/GJBaseGameLayer.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     std::chrono::time_point<std::chrono::steady_clock> s_lastDiscordUpdate;
     std::map<std::string, std::unique_ptr<rift::Script>> s_discordScripts;
     static time_t s_startTimestamp, s_levelTimestamp;

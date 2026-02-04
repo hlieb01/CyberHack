@@ -13,7 +13,7 @@
 
 #include "mods.hpp"
 
-namespace eclipse::api {
+namespace cyber::api {
 using namespace geode::prelude;
 
 std::map<std::string, StdFunction<bool()>> g_cheats;

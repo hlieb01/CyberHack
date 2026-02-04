@@ -1,7 +1,7 @@
 #pragma once
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Simple label component, that displays a title.
     class LabelComponent : public Component {
     public:

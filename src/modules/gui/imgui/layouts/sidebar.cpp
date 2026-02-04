@@ -5,7 +5,7 @@
 #include <modules/gui/theming/manager.hpp>
 #include <modules/i18n/translations.hpp>
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     void SidebarLayout::init() {
         m_tabs.clear();
@@ -59,7 +59,7 @@ namespace eclipse::gui::imgui {
             ImGui::SameLine();
 
             ImGui::SetCursorPosY(11);
-            ImGui::TextUnformatted("Eclipse Menu");
+            ImGui::TextUnformatted("CyberHack Menu");
 
             ImGui::EndChild();
 

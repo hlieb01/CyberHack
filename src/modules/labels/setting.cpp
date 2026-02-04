@@ -6,7 +6,7 @@
 
 #include "variables.hpp"
 
-namespace eclipse::labels {
+namespace cyber::labels {
     size_t LabelSettings::instanceCount = 0;
 
     // Handle the event based on the type and condition
@@ -70,7 +70,7 @@ namespace eclipse::labels {
 
     void LabelSettings::promptSave() const {
         geode::utils::file::FilePickOptions::Filter filter;
-        filter.description = "Eclipse Label (*.ecl)";
+        filter.description = "CyberHack Label (*.ecl)";
         filter.files.insert("*.ecl");
 
         geode::utils::file::pick(

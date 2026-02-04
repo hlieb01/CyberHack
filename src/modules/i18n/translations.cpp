@@ -6,7 +6,7 @@
 #include <nlohmann/json.hpp>
 #include <utils.hpp>
 
-namespace eclipse::i18n {
+namespace cyber::i18n {
     nlohmann::json g_fallback = {
         {"language-code", "null"},
     };
@@ -209,7 +209,7 @@ namespace eclipse::i18n {
 
         using namespace geode::utils;
         web::WebRequest()
-            .get(fmt::format("https://raw.githubusercontent.com/EclipseMenu/translations/refs/heads/main/translations/{}.lang.json", code))
+            .get(fmt::format("https://raw.githubusercontent.com/CyberHackMenu/translations/refs/heads/main/translations/{}.lang.json", code))
             .listen([code](web::WebResponse* value) {
                 if (!value->ok()) {
                     return;
@@ -282,7 +282,7 @@ namespace eclipse::i18n {
 
         using namespace geode::utils;
         web::WebRequest()
-            .get("https://raw.githubusercontent.com/EclipseMenu/translations/refs/heads/metadata/metadata.json")
+            .get("https://raw.githubusercontent.com/CyberHackMenu/translations/refs/heads/metadata/metadata.json")
             .listen([](web::WebResponse* value) {
                 if (!value->ok()) {
                     return;

@@ -8,7 +8,7 @@
 
 #ifndef GEODE_IS_MOBILE
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     double degToRad(double degrees) {
         return degrees * std::numbers::pi / 180;
     }

@@ -6,7 +6,7 @@
 #include <modules/gui/components/int-toggle.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class IntToggleComponentNode : public BaseComponentNode<IntToggleComponentNode, cocos2d::CCMenu, IntToggleComponent, float>, public TextInputDelegate {
     protected:
         CCMenuItemToggler* m_toggler = nullptr;

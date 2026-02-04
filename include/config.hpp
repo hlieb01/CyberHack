@@ -7,7 +7,7 @@
 #include <utility>
 #include <Geode/loader/Event.hpp>
 
-namespace eclipse::config {
+namespace cyber::config {
     /// @brief Concept for supported types in the config system (bool, int, float, std::string)
     template <typename T>
     concept SupportedType = requires(T a) {
@@ -15,7 +15,7 @@ namespace eclipse::config {
     };
 }
 
-namespace eclipse::events {
+namespace cyber::events {
     template <config::SupportedType T>
     class RequestConfigValueEvent : public geode::Event {
     public:
@@ -58,7 +58,7 @@ namespace eclipse::events {
 
 #ifndef ECLIPSE_DONT_DEFINE_IMPLS
 
-namespace eclipse::config {
+namespace cyber::config {
     /// @brief Get a config value by key from the session storage.
     /// @param key The key of the value.
     /// @param defaultValue The default value to return if the key doesn't exist.

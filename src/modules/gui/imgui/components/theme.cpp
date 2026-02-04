@@ -52,7 +52,7 @@ std::pair<std::optional<std::string>, float> truncateString(std::string_view str
     return { std::nullopt, labelMaxWidth };
 }
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     std::vector<std::string> THEME_NAMES = {
         "ImGui", "MegaHack", "MegaOverlay", "Gruvbox", "OpenHack"

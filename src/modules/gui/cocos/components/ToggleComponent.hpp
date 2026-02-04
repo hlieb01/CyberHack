@@ -5,7 +5,7 @@
 #include <modules/gui/cocos/popup/options-popup.hpp>
 #include <modules/gui/components/toggle.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ToggleComponentNode : public BaseComponentNode<ToggleComponentNode, cocos2d::CCMenu, ToggleComponent, float> {
     protected:
         CCMenuItemToggler* m_toggler = nullptr;

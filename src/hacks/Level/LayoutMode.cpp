@@ -8,7 +8,7 @@
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
 
     // thanks toby for permission!
     // https://github.com/TobyAdd/GDH/blob/main/src/layoutMode.cpp

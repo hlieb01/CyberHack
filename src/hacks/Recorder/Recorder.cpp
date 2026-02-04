@@ -21,7 +21,7 @@
 #define STR(x) x
 #endif
 
-namespace eclipse::hacks::Recorder {
+namespace cyber::hacks::Recorder {
     static recorder::Recorder s_recorder;
 
     bool levelDone = false;
@@ -316,7 +316,7 @@ namespace eclipse::hacks::Recorder {
             if (!s_recorder.isRecording() || m_gameState.m_currentProgress <= 0) return GJBaseGameLayer::update(dt);
 
             float endscreen = config::get<"recorder.endscreen", float>(5.f);
-            eclipse::config::set<bool>("global.tpsbypass.toggle", true);
+            cyber::config::set<bool>("global.tpsbypass.toggle", true);
 
             if (levelDone) {
                 if (afterEndTimer > endscreen && s_recorder.isRecording() && !popupShown) {

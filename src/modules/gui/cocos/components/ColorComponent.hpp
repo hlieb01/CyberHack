@@ -5,7 +5,7 @@
 #include <modules/gui/cocos/nodes/color-picker.hpp>
 #include <modules/gui/components/color.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ColorComponentNode : public BaseComponentNode<ColorComponentNode, cocos2d::CCMenu, ColorComponent, float> {
     protected:
         ColorPicker* m_colorBtn = nullptr;

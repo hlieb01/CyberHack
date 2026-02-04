@@ -2,7 +2,7 @@
 #include "layout.hpp"
 #include "../core/tab.hpp"
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     class SidebarLayout : public Layout {
     public:

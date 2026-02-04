@@ -3,7 +3,7 @@
 
 #include "setting.hpp"
 
-namespace eclipse::labels {
+namespace cyber::labels {
     LabelEvent::~LabelEvent() {
         EventManager::get().removeEvent(this);
     }

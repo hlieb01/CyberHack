@@ -4,7 +4,7 @@
 #include <modules/gui/components/button.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ButtonComponentNode : public BaseComponentNode<ButtonComponentNode, CCMenuItemSpriteExtra, ButtonComponent, float> {
     public:
         void toggled(CCObject*) {

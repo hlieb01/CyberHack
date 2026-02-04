@@ -4,7 +4,7 @@
 
 #include "FallbackBMFont.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     OneOfPicker* OneOfPicker::create(std::vector<std::string>&& options, Function<void(int)>&& callback, size_t index) {
         auto ret = new OneOfPicker();
         if (ret->init(std::move(options), std::move(callback), index)) {

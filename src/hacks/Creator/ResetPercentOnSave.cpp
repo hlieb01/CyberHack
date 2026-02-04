@@ -5,7 +5,7 @@
 
 #include <Geode/modify/EditorPauseLayer.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
     class $hack(ResetPercentOnSave) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.creator");

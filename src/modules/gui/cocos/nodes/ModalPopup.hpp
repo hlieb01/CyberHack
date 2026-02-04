@@ -1,11 +1,11 @@
 #pragma once
 #include <modules/gui/popup.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
 
-    class ModalPopup : public geode::Popup<eclipse::Popup&&> {
+    class ModalPopup : public geode::Popup<cyber::Popup&&> {
     protected:
-        bool setup(eclipse::Popup&& settings) override;
+        bool setup(cyber::Popup&& settings) override;
         void onExit() override;
         cocos2d::CCNode* createButtonSprite(std::string_view text) const;
         void keyBackClicked() override;
@@ -14,8 +14,8 @@ namespace eclipse::gui::cocos {
         void onBtn2(cocos2d::CCObject* sender);
 
         bool m_cancelable = true;
-        eclipse::Popup m_settings;
+        cyber::Popup m_settings;
     public:
-        static ModalPopup* create(eclipse::Popup&& settings);
+        static ModalPopup* create(cyber::Popup&& settings);
     };
 }

@@ -6,7 +6,7 @@
 #include <Geode/modify/OptionsLayer.hpp>
 #include <Geode/modify/PauseLayer.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(AllowLowVolume) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

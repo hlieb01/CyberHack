@@ -10,11 +10,11 @@ enum class PlayerMode {
     Spider, Swing
 };
 
-namespace eclipse::gui {
+namespace cyber::gui {
     class Color;
 }
 
-namespace eclipse::utils {
+namespace cyber::utils {
     /// @brief Returns a random device.
     /// @return Random device.
     std::mt19937_64& getRng();
@@ -118,7 +118,7 @@ namespace eclipse::utils {
     float getTPS();
 
     /// @brief Get custom CCMenu created in UILayer.
-    class cocos2d::CCMenu* getEclipseUILayer();
+    class cocos2d::CCMenu* getCyberHackUILayer();
 
     /// @brief Checks if a string matches another one (case-insensitive)
     bool matchesStringFuzzy(std::string_view haystack, std::string_view needle);

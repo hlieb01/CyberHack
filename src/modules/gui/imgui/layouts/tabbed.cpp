@@ -6,7 +6,7 @@
 #include <modules/gui/imgui/imgui.hpp>
 #include <modules/gui/theming/manager.hpp>
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     void TabbedLayout::init() {
         m_windows.clear();

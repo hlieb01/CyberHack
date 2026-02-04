@@ -18,7 +18,7 @@
 #include <modules/utils/VMTHooker.hpp>
 #include <modules/gui/cocos/cocos.hpp>
 
-namespace eclipse::gui::blur {
+namespace cyber::gui::blur {
 
     RenderTexture ppRt0;
     RenderTexture ppRt1;
@@ -367,7 +367,7 @@ namespace eclipse::gui::blur {
 
 #else
 
-namespace eclipse::gui::blur {
+namespace cyber::gui::blur {
 
     void init() {}
 

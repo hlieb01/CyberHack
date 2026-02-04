@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCLayerColor.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(TransparentLists) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.global");

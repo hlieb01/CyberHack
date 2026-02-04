@@ -2,7 +2,7 @@
 
 #include <gdr_convert.hpp>
 
-namespace eclipse::bot {
+namespace cyber::bot {
 
     enum class State {
         DISABLED,
@@ -11,7 +11,7 @@ namespace eclipse::bot {
     };
 
     struct BotReplay : gdr::Replay<BotReplay, gdr::Input<>> {
-        BotReplay() : Replay("EclipseBot", 1) {}
+        BotReplay() : Replay("CyberHackBot", 1) {}
     };
 
     class Bot {

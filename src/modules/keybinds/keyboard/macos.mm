@@ -14,7 +14,7 @@ using namespace geode::prelude;
 
 using EventType = void(*)(EAGLView*, SEL, NSEvent*);
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     // i swear, person who assigned these keycodes was drunk
     Keys convertMacKey(int keycode) {
         switch (keycode) {

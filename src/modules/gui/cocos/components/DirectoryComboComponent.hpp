@@ -3,7 +3,7 @@
 
 #include <modules/gui/components/filesystem-combo.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class FilesystemComboComponentNode : public BaseComponentNode<FilesystemComboComponentNode, cocos2d::CCMenu, FilesystemComboComponent, float> {
     protected:
         TranslatedLabel* m_label = nullptr;

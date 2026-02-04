@@ -21,7 +21,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::hacks::Bot {
+namespace cyber::hacks::Bot {
     static bot::Bot s_bot;
     static bool s_respawning = false;
 

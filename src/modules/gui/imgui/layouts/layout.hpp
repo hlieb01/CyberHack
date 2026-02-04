@@ -1,6 +1,6 @@
 #pragma once
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
 
     enum class LayoutMode {
         Tabbed,

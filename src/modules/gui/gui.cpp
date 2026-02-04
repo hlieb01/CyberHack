@@ -25,7 +25,7 @@
 #include "components/slider.hpp"
 #include "components/toggle.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     MenuTab::MenuTab(std::string title, bool isSearchedFor)
         : m_title(std::move(title)), m_isSearchedFor(isSearchedFor) {}
 

@@ -1,6 +1,6 @@
 #include "move-action.hpp"
 
-namespace eclipse::gui::animation {
+namespace cyber::gui::animation {
     std::unique_ptr<MoveAction> MoveAction::create(double duration, ImVec2* vector, ImVec2 target, EasingFunction easing) {
         auto instance = std::make_unique<MoveAction>();
         instance->m_duration = duration;

@@ -18,7 +18,7 @@
 
 #include <dankmeme.globed2/include/globed.hpp>
 
-namespace eclipse::labels {
+namespace cyber::labels {
     static std::vector<EffectGameObject*> s_coins;
 
     rift::Value getConfigValue(std::string const& key) {

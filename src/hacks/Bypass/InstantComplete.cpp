@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(InstantComplete) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

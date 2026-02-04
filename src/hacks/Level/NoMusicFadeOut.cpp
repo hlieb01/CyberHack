@@ -5,7 +5,7 @@
 
 #include <Geode/modify/FMODAudioEngine.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(NoMusicFadeOut) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

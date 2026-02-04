@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PauseLayer.hpp>
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(ConfirmRestart) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

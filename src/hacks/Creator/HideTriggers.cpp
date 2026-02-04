@@ -6,7 +6,7 @@
 #include <Geode/modify/EditorUI.hpp>
 #include <Geode/modify/LevelEditorLayer.hpp>
 
-namespace eclipse::hacks::Creator {
+namespace cyber::hacks::Creator {
     static std::vector<GameObject*> s_editorTriggers;
 
     class $hack(HideTriggers) {

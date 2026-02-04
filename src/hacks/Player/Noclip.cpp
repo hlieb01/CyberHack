@@ -11,7 +11,7 @@
 #include <Geode/modify/GJBaseGameLayer.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $hack(Noclip) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.player");
@@ -87,7 +87,7 @@ namespace eclipse::hacks::Player {
                 );
                 fields->m_noclipTint->setZOrder(1000);
                 fields->m_noclipTint->setID("nocliptint"_spr);
-                if (auto uiMenu = utils::getEclipseUILayer()) {
+                if (auto uiMenu = utils::getCyberHackUILayer()) {
                     uiMenu->addChild(fields->m_noclipTint);
                 } else { // fallback
                     m_uiLayer->addChild(fields->m_noclipTint);

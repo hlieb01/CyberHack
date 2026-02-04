@@ -1,11 +1,11 @@
 #pragma once
 #include <Geode/utils/web.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class TranslatedLabel;
 }
 
-namespace eclipse::i18n {
+namespace cyber::i18n {
     class DownloadPopup : public geode::Popup<std::string const&> {
     protected:
         bool setup(std::string const& charset) override;

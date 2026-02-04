@@ -6,7 +6,7 @@
 #include <Geode/modify/GameObject.hpp>
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Player {
+namespace cyber::hacks::Player {
     class $modify(AllPassGOHook, GameObject) {
         struct Fields {
             bool m_isPassable = false;

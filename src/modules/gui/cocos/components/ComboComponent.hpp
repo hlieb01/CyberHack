@@ -6,7 +6,7 @@
 
 #include <modules/gui/cocos/popup/scroll-layer.hpp>
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     class ComboComponentNode : public BaseComponentNode<ComboComponentNode, cocos2d::CCMenu, ComboComponent, float> {
     protected:
         TranslatedLabel* m_label = nullptr;

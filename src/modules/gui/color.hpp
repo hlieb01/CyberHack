@@ -10,7 +10,7 @@
 struct ImVec4;
 using ImU32 = unsigned int;
 
-namespace eclipse::gui {
+namespace cyber::gui {
     struct Color {
         float r, g, b, a;
 

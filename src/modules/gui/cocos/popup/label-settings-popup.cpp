@@ -12,7 +12,7 @@
 
 #include "scroll-layer.hpp"
 
-namespace eclipse::gui::cocos {
+namespace cyber::gui::cocos {
     constexpr GLuint DISABLED_OPACITY = 255 * 0.3f;
 
     class PopupTab : public CCMenuItemSpriteExtra {

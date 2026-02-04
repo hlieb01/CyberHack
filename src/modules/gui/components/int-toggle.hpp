@@ -2,7 +2,7 @@
 #include <functional>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Input int component to input a value from a range. Can be toggled.
     class IntToggleComponent : public Component {
     public:

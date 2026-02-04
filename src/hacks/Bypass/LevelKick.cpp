@@ -5,7 +5,7 @@
 
 #include <Geode/modify/GJBaseGameLayer.hpp>
 
-namespace eclipse::hacks::Bypass {
+namespace cyber::hacks::Bypass {
     class $hack(LevelKick) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.bypass");

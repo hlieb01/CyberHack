@@ -18,7 +18,7 @@ constexpr float MAX_TPS = 100000.f;
 #include <dlfcn.h>
 #endif
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     using TicksType =
         GEODE_WINDOWS(uint32_t)
         GEODE_ANDROID64(uint32_t)

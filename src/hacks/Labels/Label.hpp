@@ -5,7 +5,7 @@
 #include <rift.hpp>
 #include <modules/labels/setting.hpp>
 
-namespace eclipse::hacks::Labels {
+namespace cyber::hacks::Labels {
 
     class LabelsContainer;
 

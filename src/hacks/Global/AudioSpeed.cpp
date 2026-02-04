@@ -6,7 +6,7 @@
 
 #include <Geode/modify/FMODAudioEngine.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     // void setSpeed(FMOD::Channel* channel) {
     //     float speed = 1.f;
     //

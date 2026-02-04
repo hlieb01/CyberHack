@@ -5,7 +5,7 @@
 
 #include <Geode/modify/CCEGLView.hpp>
 
-namespace eclipse::keybinds {
+namespace cyber::keybinds {
     Keys convertGlfwKey(int key) {
         switch (key) {
             case GLFW_KEY_A: return Keys::A;

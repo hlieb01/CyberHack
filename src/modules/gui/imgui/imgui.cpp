@@ -23,7 +23,7 @@
 static bool isTracingPopupOpen = false;
 
 void showTracingPopup() {
-    using namespace eclipse;
+    using namespace cyber;
     static auto _ = [] {
         auto& keybind = keybinds::Manager::get()->addListener("debug.tracing", [](bool down) {
             if (down) {
@@ -85,7 +85,7 @@ void showTracingPopup() {
 }
 #endif
 
-namespace eclipse::gui::imgui {
+namespace cyber::gui::imgui {
     bool ImGuiRenderer::s_initialized = false;
 
     std::string_view FontManager::FontMetadata::getName() const {

@@ -6,7 +6,7 @@
 #include <Geode/modify/FMODAudioEngine.hpp>
 
 
-namespace eclipse::hacks::Level {
+namespace cyber::hacks::Level {
     class $hack(LegacyPulse) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

@@ -2,7 +2,7 @@
 #include <functional>
 #include "base-component.hpp"
 
-namespace eclipse::gui {
+namespace cyber::gui {
     /// @brief Slider component to select a value from a range.
     class SliderComponent : public Component {
     public:

@@ -1,7 +1,7 @@
 #pragma once
 #include <modules/gui/imgui/components/theme.hpp>
 
-namespace eclipse::gui::imgui::themes {
+namespace cyber::gui::imgui::themes {
     class OpenHack final : public Theme {
         bool checkbox(
             std::string const& label, bool& value, bool isSearchedFor,

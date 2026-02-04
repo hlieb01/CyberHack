@@ -5,7 +5,7 @@
 
 #include <Geode/modify/PlayLayer.hpp>
 
-namespace eclipse::hacks::Global {
+namespace cyber::hacks::Global {
     class $hack(AccuratePercentage) {
         void init() override {
             auto tab = gui::MenuTab::find("tab.level");

@@ -12,7 +12,7 @@
 
 using namespace geode::prelude;
 
-namespace eclipse::hacks::Bot {
+namespace cyber::hacks::Bot {
 
 size_t getWriteSizeFromRIP(uint64_t rip, const CONTEXT* ctx)
 {
@@ -391,7 +391,7 @@ class $modify(MPFPlayLayer, PlayLayer) {
 
     void loadFromCheckpoint(CheckpointObject* checkpoint) {
         int botState = config::get<int>("bot.state", 0);
-        if (botState != (int)eclipse::bot::State::RECORD)
+        if (botState != (int)cyber::bot::State::RECORD)
             return PlayLayer::loadFromCheckpoint(checkpoint);
 
         PlayLayer::loadFromCheckpoint(checkpoint);
@@ -413,7 +413,7 @@ class $modify(MPFPlayLayer, PlayLayer) {
         bool hasCapture = s_memoryTracker.isCaptureEnabled();
         int botState = config::get<int>("bot.state", 0);
         int practiceFixMode = config::get<int>("bot.practice-fix-mode", 0);
-        if(practiceFixMode == 1 && s_currentFrame > 0 && m_isPracticeMode && botState == (int)eclipse::bot::State::RECORD && !hasCapture) {
+        if(practiceFixMode == 1 && s_currentFrame > 0 && m_isPracticeMode && botState == (int)cyber::bot::State::RECORD && !hasCapture) {
             s_memoryTracker.clearWatchedRegions();
             #define REGION(p,x,y) s_memoryTracker.addWatchedRegion((uintptr_t)p + offsetof(PlayerObject, x), (uintptr_t)p + offsetof(PlayerObject, y));
             #pragma GCC diagnostic push
